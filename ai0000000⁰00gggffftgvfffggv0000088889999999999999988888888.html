@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>VIP Panel</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(180deg,#000,#1a1a2e);
+    min-height:100vh;
+    color:white;
+    display:flex;
+    flex-direction:column;
+}
+
+/* Top Buttons */
+.top{
+    padding:20px;
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+.btn{
+    width:100%;
+    padding:18px;
+    border-radius:50px;
+    border:none;
+    font-size:18px;
+    font-weight:800;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:12px;
+    cursor:pointer;
+    box-shadow:0 0 20px rgba(0,0,0,.5);
+}
+
+.telegram{
+    background:linear-gradient(90deg,#8e2de2,#4a00e0);
+}
+
+.premium{
+    background:linear-gradient(90deg,#1f00ff,#5a00ff);
+}
+
+.deposit{
+    background:#2a2e3a;
+    margin-top:40px;
+    padding:25px;
+    font-size:22px;
+}
+
+/* iframe site */
+.site{
+    margin-top:30px;
+    width:100%;
+    flex:1;
+    border:none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="top">
+
+    <button class="btn telegram" onclick="openTelegram()">
+        🚀 JOIN VIP TELEGRAM CHANNEL
+    </button>
+
+    <button class="btn premium" onclick="openRegister()">
+        💸 PRIMIUM HACK 💸
+    </button>
+
+    <button class="btn deposit" onclick="openRegister()">
+        DEPOSIT HACK
+    </button>
+
+</div>
+
+<iframe class="site" src="https://bdggame0.site/#/register?invitationCode=6706342257874"></iframe>
+
+<script>
+function openTelegram(){
+    window.open("https://t.me/+uTxHaZT0TWJlNDZl","_blank");
+}
+
+function openRegister(){
+    window.open("https://bdggame0.site/#/register?invitationCode=6706342257874","_blank");
+}
+</script>
+
+</body>
+</html>
